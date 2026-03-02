@@ -1,0 +1,2 @@
+"IoT-Sentinel: Real-Time Behavioral Drift & Trust Analytics for Critical Infrastructure."
+​The Problem: Most IoT devices (like smart weather monitors) lack built-in security, making them easy targets for attacks like DoS or port scanning. When an attack occurs, it is difficult to identify the exact moment the device's behavior "drifted" from normal to compromised. There is a critical need for a Blue Team tool that analyzes network telemetry to score device trustworthiness and provide explainable evidence of an attack.
